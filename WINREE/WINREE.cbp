@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="WINREE" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Win32 Release">
+				<Option output="C:/Users/alber/Documents/SourceCode/WinREE/WINREE/Release/WINREE" prefix_auto="1" extension_auto="1" />
+				<Option object_output="./Release" />
+				<Option type="0" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-W" />
+					<Add option="-fexceptions" />
+					<Add option="-O2" />
+					<Add option="-DWIN32" />
+					<Add option="-DNDEBUG" />
+					<Add option="-D_WINDOWS" />
+					<Add option="-D_AFXDLL" />
+					<Add option="-D_MBCS" />
+				</Compiler>
+				<Linker>
+					<Add library="kernel32" />
+					<Add library="user32" />
+					<Add library="gdi32" />
+					<Add library="winspool" />
+					<Add library="comdlg32" />
+					<Add library="advapi32" />
+					<Add library="shell32" />
+					<Add library="ole32" />
+					<Add library="oleaut32" />
+					<Add library="uuid" />
+					<Add library="odbc32" />
+					<Add library="odbccp32" />
+				</Linker>
+			</Target>
+			<Target title="Win32 Debug">
+				<Option output="C:/Users/alber/Documents/SourceCode/WinREE/WINREE/Debug/WINREE" prefix_auto="1" extension_auto="1" />
+				<Option object_output="./Debug" />
+				<Option type="0" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-W" />
+					<Add option="-fexceptions" />
+					<Add option="-g" />
+					<Add option="-DWIN32" />
+					<Add option="-D_DEBUG" />
+					<Add option="-D_WINDOWS" />
+				</Compiler>
+				<Linker>
+					<Add library="kernel32" />
+					<Add library="user32" />
+					<Add library="gdi32" />
+					<Add library="winspool" />
+					<Add library="comdlg32" />
+					<Add library="advapi32" />
+					<Add library="shell32" />
+					<Add library="ole32" />
+					<Add library="oleaut32" />
+					<Add library="uuid" />
+					<Add library="odbc32" />
+					<Add library="odbccp32" />
+				</Linker>
+			</Target>
+		</Build>
+		<Unit filename="AnalysisDialog.cpp" />
+		<Unit filename="AnalysisDialog.h" />
+		<Unit filename="DRAWREE.CPP" />
+		<Unit filename="DiagnosticDialog.cpp" />
+		<Unit filename="DiagnosticDialog.h" />
+		<Unit filename="MAINFRM.CPP" />
+		<Unit filename="MAINFRM.H" />
+		<Unit filename="REEGRAPH.H" />
+		<Unit filename="RESOURCE.H" />
+		<Unit filename="RES/TOOLBAR.bmp" />
+		<Unit filename="RES/WINREDOC.ICO" />
+		<Unit filename="RES/WINREE.ICO" />
+		<Unit filename="RES/WINREE.RC2" />
+		<Unit filename="STDAFX.CPP" />
+		<Unit filename="STDAFX.H" />
+		<Unit filename="TABLEREE.CPP" />
+		<Unit filename="TABLEREE.H" />
+		<Unit filename="WINREDOC.CPP" />
+		<Unit filename="WINREDOC.H" />
+		<Unit filename="WINREE.CPP" />
+		<Unit filename="WINREE.H" />
+		<Unit filename="WINREE.RC">
+			<Option compilerVar="WINDRES" />
+		</Unit>
+		<Unit filename="WINREVW.CPP" />
+		<Unit filename="WINREVW.H" />
+		<Unit filename="users/ajf/SRC/WindowsSource/deconv.src/dcnv_1.cpp" />
+		<Unit filename="users/ajf/SRC/WindowsSource/deconv.src/dcnv_2.cpp" />
+		<Unit filename="users/ajf/SRC/WindowsSource/deconv.src/dcnv_3.cpp" />
+		<Unit filename="users/ajf/SRC/WindowsSource/deconv.src/dcnvmain.cpp" />
+		<Unit filename="users/ajf/SRC/WindowsSource/deconv.src/getline.cpp" />
+		<Unit filename="users/ajf/SRC/WindowsSource/deconv.src/getoxide.cpp" />
+		<Unit filename="users/ajf/SRC/WindowsSource/deconv.src/getrawd.cpp" />
+		<Unit filename="users/ajf/SRC/WindowsSource/deconv.src/matinv.cpp" />
+		<Unit filename="users/ajf/SRC/WindowsSource/norm.src/getchond.cpp" />
+		<Unit filename="users/ajf/SRC/WindowsSource/norm.src/getppmd.cpp" />
+		<Unit filename="users/ajf/SRC/WindowsSource/norm.src/normmain.cpp" />
+		<Unit filename="users/ajf/SRC/WindowsSource/ree_abun.src/abunmain.cpp" />
+		<Unit filename="users/ajf/SRC/WindowsSource/ree_abun.src/conc_ree.cpp" />
+		<Unit filename="users/ajf/SRC/WindowsSource/ree_abun.src/dcnv_tra.cpp" />
+		<Unit filename="users/ajf/SRC/WindowsSource/ree_abun.src/getcntsd.cpp" />
+		<Unit filename="users/ajf/SRC/WindowsSource/ree_abun.src/instring.cpp" />
+		<Unit filename="users/ajf/SRC/WindowsSource/ree_abun.src/select_d.cpp" />
+		<Extensions>
+			<code_completion />
+			<envvars />
+			<debugger />
+			<lib_finder disable_auto="1" />
+		</Extensions>
+	</Project>
+</CodeBlocks_project_file>

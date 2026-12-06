@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# Windows build output (Visual C++ Debug/Release folders)
+WINREE/Debug/
+WINREE/Release/
+
+# Analysis output written next to the raw .REE files by the Python version.
+# (The original reference outputs, e.g. WINREE/tipx011.ree.cnt, are lower case.)
+*.REE.cnt
+*.REE.ppm
+*.REE.nrm

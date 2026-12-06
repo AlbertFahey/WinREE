@@ -1,0 +1,14 @@
+#
+#	makefile for norm program
+#
+#	Copyright (c) 1987   Albert Joseph Fahey.   All Rights Reserved.
+#
+CFLAGS = +2 +F -S -E150
+OBJS = -lm87s -lc
+CC = cc
+FILES = main.o getchond.o getdata.o getline.o
+#
+#
+all: $(FILES)
+	ln -o norm.exe $(FILES) $(OBJS)
+

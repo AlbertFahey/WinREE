@@ -1,0 +1,5 @@
+Copyright (c) 1987   Albert Joseph Fahey.   All Rights Reserved.
+
+This notice must be embedded in or attached to all copies, including 
+partial copies, of the software or any revisions thereof.
+
