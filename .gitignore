@@ -11,3 +11,8 @@ WINREE/Release/
 *.REE.cnt
 *.REE.ppm
 *.REE.nrm
+
+# Editor backups
+\#*\#
+.\#*
+*~
