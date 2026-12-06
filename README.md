@@ -1,1 +1,1 @@
-Fahey, Albert J. "Details of the measurement of rare earth and other trace element abundances by secondary ion mass spectrometry." International Journal of Mass Spectrometry 176, no. 1-2 (1998): 63-76.
+Fahey, Albert J. "Details of the measurement of rare earth and other trace element abundances by secondary ion mass spectrometry." International Journal of Mass Spectrometry 176, no. 1-2 (1998): 63-76. 
