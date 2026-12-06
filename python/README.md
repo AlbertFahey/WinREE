@@ -76,3 +76,15 @@ python3 -m winree --batch --no-pass3 --no-cnt --no-ppm --norm CI.ABU DATA.REE
 
 `ADD_REE.SRC/ADD_REE.C` is an unfinished fragment (declarations only, no body),
 so there was nothing to translate.
+
+## License
+
+Copyright (c) 1987-2026 Albert Joseph Fahey.
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free Software
+Foundation, either version 3 of the License, or (at your option) any later
+version. See [LICENSE](../LICENSE) for the full text.
+
+This applies to the whole repository, including the original C/C++ sources. It
+replaces the older "All Rights Reserved" notices in those files.
